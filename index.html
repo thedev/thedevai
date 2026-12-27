@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>thedev.ai | Agentic Engineering Lead | Technical Architect | Fractional CTO — London</title>
+    <title>thedev.ai | Principal Engineer | Technical Architect | Fractional CTO, London</title>
+    <meta name="description" content="Alex Ionica is a principal engineer and fractional CTO in London. He has led development teams for over ten years and now leads AI-assisted development the same way.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -25,18 +26,20 @@
         .logo-item { filter: brightness(0) invert(1); opacity: 0.4; transition: all 0.4s ease; }
         .logo-item:hover { opacity: 1; }
         .hero-gradient { background: radial-gradient(circle at 50% 50%, #1a1e23 0%, #050505 100%); }
-        .case-card:hover .case-arrow { transform: translateX(4px); }
-        .case-arrow { transition: transform 0.2s ease; }
-        .availability-bar { background: repeating-linear-gradient(90deg, #CCFF00 0px, #CCFF00 8px, #050505 8px, #050505 16px); }
+        a:focus-visible { outline: 2px solid #CCFF00; outline-offset: 3px; }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .animate-pulse { animation: none; }
+        }
     </style>
 </head>
 <body class="bg-brand-bg text-gray-300 font-sans antialiased">
 
-<!-- AVAILABILITY BANNER -->
+<!-- STATUS BANNER -->
 <div class="w-full bg-brand-surface border-b border-white/5 py-2.5 px-6 flex items-center justify-center gap-4 text-center">
     <div class="w-2 h-2 rounded-full bg-brand-accent animate-pulse flex-shrink-0"></div>
-    <p class="text-xs font-mono text-gray-400 tracking-wide">
-        Currently engaged · <span class="text-white">available for new contracts from January 2027</span> · <a href="#contact" class="text-brand-accent hover:underline">start the conversation now</a>
+    <p class="text-xs text-gray-400">
+        Currently on a contract. <a href="#contact" class="text-brand-accent hover:underline">Happy to talk about future work.</a>
     </p>
 </div>
 
@@ -51,15 +54,17 @@
             <span class="hidden sm:block">thedev.ai</span>
         </a>
 
-        <div class="hidden md:flex items-center space-x-10 text-xs font-mono uppercase tracking-widest">
-            <a href="#agentic" class="hover:text-brand-accent transition-colors">AI & agentic</a>
+        <div class="hidden md:flex items-center space-x-10 text-sm">
+            <a href="#help" class="hover:text-brand-accent transition-colors">How I help</a>
+            <a href="#picture" class="hover:text-brand-accent transition-colors">Big picture</a>
+            <a href="#teams" class="hover:text-brand-accent transition-colors">Leading teams</a>
             <a href="#results" class="hover:text-brand-accent transition-colors">Results</a>
             <a href="#about" class="hover:text-brand-accent transition-colors">About</a>
         </div>
 
         <div class="flex items-center">
-            <a href="#contact" class="px-5 py-2 bg-white text-black text-[10px] md:text-xs font-bold uppercase tracking-widest hover:bg-brand-accent transition-all">
-                Book a call
+            <a href="#contact" class="px-5 py-2 bg-white text-black text-xs font-bold hover:bg-brand-accent transition-all">
+                Get in touch
             </a>
         </div>
     </div>
@@ -70,25 +75,25 @@
     <div class="absolute inset-0 bg-grid pointer-events-none"></div>
     <div class="max-w-7xl mx-auto px-6 relative z-10">
 
-        <p class="font-mono text-brand-accent text-sm mb-8 tracking-wide">
-            Engineering lead · Technical Architect · Fractional CTO · London
+        <p class="font-mono text-brand-accent text-sm mb-8">
+            Principal engineer and fractional CTO, London
         </p>
 
-        <h1 class="text-6xl md:text-8xl font-bold text-white tracking-tighter leading-[0.9] mb-10">
-            AI writes code.<br />Someone still has<br />to decide <span class="text-brand-accent">what.</span>
+        <h1 class="text-5xl md:text-7xl font-bold text-white tracking-tighter leading-[0.95] mb-10 max-w-4xl">
+            AI can write the code. Someone still has to lead the work.
         </h1>
 
         <p class="text-xl md:text-2xl text-gray-400 max-w-2xl mb-6 font-light leading-relaxed">
-            I architect agentic systems, direct AI-driven development, and own what ships. The judgment, the scoping, the accountability — that's the part that doesn't get automated.
+            I have led development teams for over ten years. I lead AI agents the same way: I plan the work, set the rules, review what comes back, and take responsibility for what ships.
         </p>
 
         <p class="text-base text-gray-500 max-w-xl mb-12 leading-relaxed">
-            17 years across DAZN, EF Education First, MongoDB, Satalia and a dozen others. £600M in revenue enabled. Available for new contracts from January 2027.
+            17 years in software. Clients include DAZN, EF Education First, MongoDB, Satalia and Belron.
         </p>
 
         <div class="flex flex-wrap gap-8 items-center">
-            <a href="#contact" class="px-8 py-4 bg-brand-accent text-black font-bold uppercase tracking-widest text-sm hover:scale-105 transition-transform">
-                Start the conversation
+            <a href="#contact" class="px-8 py-4 bg-brand-accent text-black font-bold text-sm hover:scale-105 transition-transform">
+                Talk to me
             </a>
 
             <div class="flex items-center gap-4 border-l border-white/20 pl-8">
@@ -103,9 +108,7 @@
                         <span class="font-mono">+12</span>
                     </div>
                 </div>
-                <div class="flex flex-col">
-                    <span class="text-xs font-mono text-gray-400 leading-relaxed">17 years. Start-ups to global enterprises.</span>
-                </div>
+                <span class="text-sm text-gray-400">Start-ups and large companies</span>
             </div>
         </div>
     </div>
@@ -114,7 +117,7 @@
 <!-- LOGOS -->
 <section class="py-16 border-t border-white/5 bg-brand-bg">
     <div class="max-w-7xl mx-auto px-6">
-        <p class="text-center text-xs font-mono text-gray-600 tracking-widest mb-10">Companies I've shipped for</p>
+        <p class="text-center text-sm text-gray-600 mb-10">Companies I have worked with</p>
         <div class="flex flex-wrap justify-center items-center gap-12 md:gap-24">
             <div class="w-32 flex justify-center"><img src="images/mongo_logo.svg" alt="MongoDB" class="logo-item max-h-7 w-auto"></div>
             <div class="w-32 flex justify-center"><img src="images/belron_logo.svg" alt="Belron" class="logo-item max-h-7 w-auto"></div>
@@ -125,152 +128,216 @@
     </div>
 </section>
 
-<!-- AGENTIC POSITIONING -->
-<section id="agentic" class="py-24 border-t border-white/5">
+<!-- HOW I HELP -->
+<section id="help" class="py-24 border-t border-white/5">
     <div class="max-w-7xl mx-auto px-6">
         <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
             <div>
                 <h2 class="text-4xl md:text-5xl font-bold text-white tracking-tighter mb-6 leading-tight">
-                    The tools changed.<br />The judgment problem didn't.
+                    Writing code is now fast. Knowing it is safe to run is not.
                 </h2>
                 <p class="text-gray-400 leading-relaxed mb-6 text-lg">
-                    Your team can generate code faster than ever. What they can't generate is the experience to know whether what they're building will survive production, scale, or the requirement they haven't thought of yet.
+                    AI tools can produce a lot of code in a day. They do not know your load, your data rules, or what broke last time. That takes someone who has run these systems in production.
                 </p>
-                <p class="text-gray-500 leading-relaxed mb-6 text-sm">
-                    I work with Claude, Cursor, and agentic tooling as a force multiplier — designing the system, setting the constraints, reviewing what the agents produce, and catching what junior engineers miss. The output is faster. The accountability is still mine.
-                </p>
-                <p class="text-gray-500 leading-relaxed text-sm">
-                    This isn't about being sceptical of AI. It's about knowing which decisions require a human who has watched systems fail at scale — and making sure those decisions get made correctly.
+                <p class="text-gray-500 leading-relaxed text-sm max-w-xl">
+                    I do not read every line. I look for the parts that can hurt you, such as login, payments, personal data, the data model and traffic spikes. Then I test those parts and set rules so the rest of the code stays inside safe limits.
                 </p>
             </div>
 
-            <div class="space-y-0 border border-white/5">
+            <div class="border border-white/5">
                 <div class="p-8 border-b border-white/5">
-                    <p class="text-white font-medium mb-1">You've adopted agentic tooling but no one's steering it</p>
-                    <p class="text-gray-500 text-sm">AI agents follow instructions precisely. I make sure the instructions are right before anyone types them.</p>
+                    <p class="text-white font-medium mb-1">Your team uses AI to write code, but nobody owns the plan.</p>
+                    <p class="text-gray-500 text-sm">I set the architecture, the rules for the agents, and the checks the code must pass.</p>
                 </div>
                 <div class="p-8 border-b border-white/5">
-                    <p class="text-white font-medium mb-1">Your AI-generated codebase is growing faster than your confidence in it</p>
-                    <p class="text-gray-500 text-sm">I audit what's been built, identify the structural risks, and put the right guardrails in place.</p>
+                    <p class="text-white font-medium mb-1">Your AI-written codebase is growing faster than anyone can review it.</p>
+                    <p class="text-gray-500 text-sm">I find the risky parts, test them, and give you a ranked list of what to fix first.</p>
                 </div>
                 <div class="p-8 border-b border-white/5">
-                    <p class="text-white font-medium mb-1">You're migrating legacy systems to AI-native architecture</p>
-                    <p class="text-gray-500 text-sm">17 years of knowing what's worth keeping — and what will quietly break everything if you don't replace it first.</p>
+                    <p class="text-white font-medium mb-1">You are moving an old system to the cloud, or adding AI to it.</p>
+                    <p class="text-gray-500 text-sm">I have built on AWS, Azure and GCP, and worked on enterprise AI platforms.</p>
                 </div>
                 <div class="p-8">
-                    <p class="text-white font-medium mb-1">You have a launch in weeks and the current build won't survive it</p>
-                    <p class="text-gray-500 text-sm">Some things haven't changed. I've rescued three products days before go-live. I know what to cut.</p>
+                    <p class="text-white font-medium mb-1">You have a launch date and the system is not ready.</p>
+                    <p class="text-gray-500 text-sm">I have taken over prototypes close to release and made them ready for production.</p>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- WHAT I DO -->
-<section class="py-20 border-t border-white/5 bg-brand-surface">
+<!-- BIG PICTURE -->
+<section id="picture" class="py-24 border-t border-white/5 bg-brand-bg">
     <div class="max-w-7xl mx-auto px-6">
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-            <div class="space-y-5">
-                <div class="w-10 h-[1px] bg-brand-accent"></div>
-                <h3 class="text-xl font-bold text-white">Agentic systems architecture</h3>
-                <p class="text-gray-400 leading-relaxed text-sm">I design the systems that AI agents build inside. Constraints, interfaces, review loops, failure modes — the scaffolding that makes agentic development safe at scale.</p>
+        <div class="max-w-3xl mb-16">
+            <h2 class="text-4xl md:text-5xl font-bold text-white tracking-tighter mb-6 leading-tight">
+                More code, faster change, more risk.
+            </h2>
+            <p class="text-gray-400 leading-relaxed text-lg">
+                Tools and models change every few months, and teams ship more code than ever. The hard parts of software are not going away. They are moving. This is how I see it, and what I do about it.
+            </p>
+        </div>
+
+        <div class="border-t border-white/10">
+            <div class="hidden md:grid grid-cols-2 gap-12 py-4 text-sm text-gray-600 border-b border-white/5">
+                <p>What is changing</p>
+                <p>What I do about it</p>
             </div>
-            <div class="space-y-5">
-                <div class="w-10 h-[1px] bg-brand-accent"></div>
-                <h3 class="text-xl font-bold text-white">AI integration that ships</h3>
-                <p class="text-gray-400 leading-relaxed text-sm">Enterprise AI wired into production infrastructure — OpenAI, Claude, MLOps pipelines — secure, auditable, and built to survive the next order of magnitude.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 py-8 border-b border-white/5">
+                <div>
+                    <p class="text-white font-medium mb-2">AI now writes a large share of new code.</p>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        One 2026 industry report says AI writes roughly half of committed code in companies that use AI tools, and that about 44% of its code generation tasks introduced a security flaw. The vendor sells security tools, so treat the numbers as a signal, not an exact figure.
+                        <a href="https://www.veracode.com/ai-report" target="_blank" rel="noopener" class="text-brand-accent hover:underline">Veracode, 2026 GenAI Code Security Report</a>
+                    </p>
+                </div>
+                <p class="text-gray-400 leading-relaxed">There is too much to review by hand, so the checks must run on their own: tests, security scans, load tests and monitoring. I decide which parts a person must still read.</p>
             </div>
-            <div class="space-y-5">
-                <div class="w-10 h-[1px] bg-brand-accent"></div>
-                <h3 class="text-xl font-bold text-white">Fractional CTO</h3>
-                <p class="text-gray-400 leading-relaxed text-sm">Technical leadership across the full picture — architecture, agentic tooling strategy, team structure, board-level communication. Personal. No handoffs.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 py-8 border-b border-white/5">
+                <p class="text-white font-medium">Models and tools change every few months.</p>
+                <p class="text-gray-400 leading-relaxed">I choose methods that still work when the tools change: automated tests, small modules, clear interfaces and good logging.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 py-8 border-b border-white/5">
+                <p class="text-white font-medium">Agents build on whatever they are given.</p>
+                <p class="text-gray-400 leading-relaxed">A bad early decision now spreads in hours, not weeks. So I spend more time on the plan, the architecture and the rules before anything is built.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 py-8 border-b border-white/5">
+                <p class="text-white font-medium">The risk moves from syntax to design.</p>
+                <p class="text-gray-400 leading-relaxed">Code that compiles and passes a demo can still fail on access control, data handling, cost or load. Those are the areas I test first.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 py-8 border-b border-white/5">
+                <p class="text-white font-medium">Law and customers still apply.</p>
+                <p class="text-gray-400 leading-relaxed">Data protection rules, security audits and customer reviews do not depend on who wrote the code. At EF Education First I built a GDPR-compliant way to handle personal data across regions.</p>
+            </div>
+        </div>
+
+        <p class="text-gray-400 leading-relaxed mt-12 max-w-2xl">
+            The goal is simple: get the speed of AI without surprises in production.
+        </p>
+    </div>
+</section>
+
+<!-- LEADING TEAMS -->
+<section id="teams" class="py-24 border-t border-white/5 bg-brand-surface">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-bold text-white tracking-tighter mb-6 leading-tight">
+                    I have led development teams since 2014.
+                </h2>
+                <p class="text-gray-400 leading-relaxed mb-6 text-lg">
+                    Working with AI agents is a lot like leading a team. You split up the work. You say what "done" means. You review what comes back. You are responsible for the result, including the parts you did not write yourself.
+                </p>
+                <p class="text-gray-500 leading-relaxed text-sm max-w-xl">
+                    I have done this with people for over ten years, as a lead developer and principal engineer. Agents are a new kind of team member, and the same habits apply: clear tasks, small steps, code review, automated tests and someone who answers for the outcome.
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                <div class="border-l-2 border-brand-accent pl-6">
+                    <p class="text-white font-medium mb-1">I set the plan and the rules.</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">At EF Education First I introduced an API-first approach and ways for different product teams to work together.</p>
+                </div>
+                <div class="border-l-2 border-brand-accent pl-6">
+                    <p class="text-white font-medium mb-1">I put checks in front of production.</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">I built release and deployment pipelines for multi-account AWS, and organised a security audit and load testing.</p>
+                </div>
+                <div class="border-l-2 border-brand-accent pl-6">
+                    <p class="text-white font-medium mb-1">I lead the people doing the work.</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">At Belron I led a team of 5 developers. At Massive Interactive I led the team that released the first microservices behind the DAZN Playback API.</p>
+                </div>
+                <div class="border-l-2 border-brand-accent pl-6">
+                    <p class="text-white font-medium mb-1">I stay responsible after release.</p>
+                    <p class="text-gray-400 text-sm leading-relaxed">I set up monitoring and central logging, and supported the live system once it was running.</p>
+                </div>
             </div>
         </div>
     </div>
 </section>
 
-
-
-<!-- CASE STUDY HIGHLIGHT — TOCA SOCIAL -->
+<!-- CASE STUDY -->
 <section class="py-24 border-t border-white/5 bg-brand-bg">
     <div class="max-w-7xl mx-auto px-6">
-        <p class="font-mono text-gray-600 text-xs tracking-widest mb-12">Case study</p>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center case-card group cursor-default">
+        <p class="text-sm text-gray-600 mb-12">Case study: TOCA Social</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
             <div>
                 <h2 class="text-4xl md:text-5xl font-bold text-white tracking-tighter mb-6 leading-tight">
-                    £250k in month one — from a prototype that couldn't launch.
+                    £250k in the first month, from a prototype.
                 </h2>
                 <p class="text-gray-400 leading-relaxed mb-6">
-                    TOCA Social had a booking platform, a launch date two months out, and a prototype that wouldn't survive real traffic. They needed someone to take ownership — not manage it.
+                    TOCA Social had a booking prototype and about two months before release. I took ownership of it as lead developer.
                 </p>
                 <p class="text-gray-500 leading-relaxed mb-8 text-sm">
-                    I reviewed the existing build, presented a plain-English report on what needed to change, and rearchitected the entire platform on AWS serverless — Terraform, Node.js, SNS/SQS, DynamoDB, Docker. We launched on time. 3,200 bookings. £250k in the first month.
+                    I reviewed the prototype and what the business needed, then wrote a report on the business, operational, technical and scaling requirements. After that I rescoped the work, redesigned it, and rebuilt it on AWS serverless services with automated infrastructure and tests.
                 </p>
-                <div class="flex gap-8 items-start">
+                <div class="flex gap-10 items-start">
                     <div>
-                        <p class="text-3xl font-bold text-white">8 wks</p>
-                        <p class="text-gray-600 text-xs font-mono mt-1">diagnosis to launch</p>
+                        <p class="text-3xl font-bold text-white">2 months</p>
+                        <p class="text-gray-600 text-sm mt-1">to release</p>
                     </div>
                     <div>
                         <p class="text-3xl font-bold text-white">£250k</p>
-                        <p class="text-gray-600 text-xs font-mono mt-1">revenue, month one</p>
+                        <p class="text-gray-600 text-sm mt-1">revenue in month one</p>
                     </div>
                     <div>
                         <p class="text-3xl font-bold text-white">3,200</p>
-                        <p class="text-gray-600 text-xs font-mono mt-1">bookings at launch</p>
+                        <p class="text-gray-600 text-sm mt-1">bookings</p>
                     </div>
                 </div>
             </div>
             <div class="border border-white/5 p-10 bg-brand-surface space-y-6">
-                <p class="text-xs font-mono text-gray-600 tracking-widest">What was broken</p>
-                <ul class="space-y-3 text-sm text-gray-400">
-                    <li class="flex gap-3"><span class="text-brand-accent mt-0.5">—</span> Prototype built for demo conditions, not real load</li>
-                    <li class="flex gap-3"><span class="text-brand-accent mt-0.5">—</span> No scalable booking or scheduling logic</li>
-                    <li class="flex gap-3"><span class="text-brand-accent mt-0.5">—</span> No DevOps, no deployment pipeline, no observability</li>
-                    <li class="flex gap-3"><span class="text-brand-accent mt-0.5">—</span> 8 weeks to a public launch with paying customers</li>
-                </ul>
-                <div class="border-t border-white/5 pt-6">
-                    <p class="text-xs font-mono text-gray-600 tracking-widest mb-3">What shipped</p>
+                <div>
+                    <p class="text-sm text-gray-500 mb-3">What I did</p>
                     <ul class="space-y-3 text-sm text-gray-400">
-                        <li class="flex gap-3"><span class="text-brand-accent mt-0.5">—</span> Full serverless AWS rebuild from scratch</li>
-                        <li class="flex gap-3"><span class="text-brand-accent mt-0.5">—</span> Real-time booking and availability engine</li>
-                        <li class="flex gap-3"><span class="text-brand-accent mt-0.5">—</span> Terraform-automated infrastructure and CI/CD</li>
-                        <li class="flex gap-3"><span class="text-brand-accent mt-0.5">—</span> Launched on schedule, zero downtime</li>
+                        <li>Reviewed the prototype and wrote a report on what had to change.</li>
+                        <li>Rescoped and redesigned the system for real traffic.</li>
+                        <li>Rebuilt it on AWS serverless services.</li>
+                        <li>Set up infrastructure as code and a deployment pipeline.</li>
+                        <li>Launched an online booking and scheduling product.</li>
                     </ul>
+                </div>
+                <div class="border-t border-white/5 pt-6">
+                    <p class="text-sm text-gray-500 mb-3">Tools used</p>
+                    <p class="text-sm text-gray-400 leading-relaxed">Node.js, Terraform, Serverless, SNS and SQS, DynamoDB, OpenAPI, Docker, Jest.</p>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- RESULTS GRID -->
+<!-- RESULTS -->
 <section id="results" class="py-24 border-t border-white/5">
     <div class="max-w-7xl mx-auto px-6">
-        <p class="font-mono text-gray-600 text-xs tracking-widest mb-12">Selected results</p>
+        <p class="text-sm text-gray-600 mb-12">Selected results</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-white/5 border border-white/5">
             <div class="bg-brand-bg p-12">
-                <span class="text-xs font-mono text-gray-600 mb-4 block tracking-widest">DAZN · Live streaming</span>
-                <h4 class="text-4xl font-bold text-white mb-3">£600M</h4>
-                <p class="text-xs font-mono text-brand-secondary mb-4 tracking-widest">annual revenue enabled</p>
-                <p class="text-gray-400 text-sm leading-relaxed">Global streaming API serving 30k requests per second at 99.99% uptime. Built the initial microservices, supported the release, and drove the scalability work that made this revenue ceiling possible.</p>
+                <span class="text-sm text-gray-600 mb-4 block">DAZN, live streaming</span>
+                <h3 class="text-4xl font-bold text-white mb-3">£600M</h3>
+                <p class="text-sm text-brand-secondary mb-4">a year in revenue enabled</p>
+                <p class="text-gray-400 text-sm leading-relaxed">I built the Playback API and the first microservices, which served 30k requests per second, and later the personalisation APIs. The extra capacity supported £600M a year in revenue.</p>
             </div>
             <div class="bg-brand-bg p-12">
-                <span class="text-xs font-mono text-gray-600 mb-4 block tracking-widest">Belron · Field operations</span>
-                <h4 class="text-4xl font-bold text-white mb-3">2×</h4>
-                <p class="text-xs font-mono text-brand-secondary mb-4 tracking-widest">technician daily productivity</p>
-                <p class="text-gray-400 text-sm leading-relaxed">Real-time 'Uber-style' scheduling system for field technicians, customers, and operators. Reduced human error, improved customer experience, and doubled daily output — rolled out across 4 countries.</p>
+                <span class="text-sm text-gray-600 mb-4 block">Belron, field operations</span>
+                <h3 class="text-4xl font-bold text-white mb-3">2x</h3>
+                <p class="text-sm text-brand-secondary mb-4">technician output per day</p>
+                <p class="text-gray-400 text-sm leading-relaxed">I led the team that built a real-time scheduling system for technicians, customers and operators, similar to how Uber matches availability and location. It cut human errors and was rolled out to 4 more countries.</p>
             </div>
             <div class="bg-brand-bg p-12">
-                <span class="text-xs font-mono text-gray-600 mb-4 block tracking-widest">MongoDB · AI modernisation</span>
-                <h4 class="text-4xl font-bold text-white mb-3">40%</h4>
-                <p class="text-xs font-mono text-brand-secondary mb-4 tracking-widest">faster enterprise AI adoption</p>
-                <p class="text-gray-400 text-sm leading-relaxed">Brought in to drive OpenAI solution innovation and accelerate enterprise cloud migration. Strategic technical leadership across modernisation and AI integration workstreams.</p>
+                <span class="text-sm text-gray-600 mb-4 block">MongoDB, AI modernisation</span>
+                <h3 class="text-4xl font-bold text-white mb-3">40%</h3>
+                <p class="text-sm text-brand-secondary mb-4">faster enterprise AI adoption</p>
+                <p class="text-gray-400 text-sm leading-relaxed">I worked on OpenAI-based solutions to speed up enterprise modernisation and cloud migration, giving technical leadership across the work.</p>
             </div>
             <div class="bg-brand-bg p-12">
-                <span class="text-xs font-mono text-gray-600 mb-4 block tracking-widest">Satalia · MLOps platform</span>
-                <h4 class="text-4xl font-bold text-white mb-3">1M+</h4>
-                <p class="text-xs font-mono text-brand-secondary mb-4 tracking-widest">AI workflows in production</p>
-                <p class="text-gray-400 text-sm leading-relaxed">Designed AI-ready enterprise platforms across AWS, Azure, and GCP — powering model training, creative analytics, and MLOps operations at scale for global enterprise clients.</p>
+                <span class="text-sm text-gray-600 mb-4 block">Satalia, MLOps platform</span>
+                <h3 class="text-4xl font-bold text-white mb-3">1M+</h3>
+                <p class="text-sm text-brand-secondary mb-4">AI workflows</p>
+                <p class="text-gray-400 text-sm leading-relaxed">I designed AI-ready platforms on AWS, Azure and GCP for model training, creative analytics and MLOps.</p>
             </div>
         </div>
     </div>
@@ -285,23 +352,20 @@
             </div>
             <div class="relative z-10 max-w-2xl">
                 <h2 class="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight tracking-tight">
-                    Every engagement is led personally by me.
+                    You work with me directly.
                 </h2>
                 <p class="text-gray-400 leading-relaxed mb-5">
-                    Independent contractor since 2014. Before that, a decade building software at NTT Data, 3Pillar Global, and as a freelancer. I've shipped at every scale — from a two-person startup to a system serving millions of concurrent users across three continents.
+                    I have worked as a software developer since 2007 and as an independent contractor since 2014. I studied computer science at Lucian Blaga University of Sibiu. Since 2014 I have been a lead developer or principal engineer on every engagement.
                 </p>
                 <p class="text-gray-500 leading-relaxed mb-5 text-sm">
-                    The thing I've learned is that most technical failures are actually judgment failures — someone made a decision early that nobody questioned, and it compounded. AI makes this faster in both directions. Agentic tooling amplifies good architectural decisions and catastrophic ones equally. My job is to make sure the right decisions get made before the agents start building.
-                </p>
-                <p class="text-gray-500 leading-relaxed mb-8 text-sm">
-                    I use Claude, Cursor, and agentic development tooling as a core part of how I work. Not as a shortcut — as a force multiplier that lets a small, senior team move at a pace that wasn't possible three years ago. The accountability for what ships is still mine.
+                    Most technical failures start as an early decision that nobody questioned. AI tools make that happen faster, in both directions: a good design gets built quickly, and so does a bad one. My job is to make the right decisions before the agents start building, and to check the result after.
                 </p>
                 <p class="text-gray-500 italic mb-8 text-sm max-w-lg border-l border-brand-accent/40 pl-4">
-                    "AI writes code faster than ever. Someone still has to decide what to build, catch what it misses, and own what ships."
+                    AI can write code quickly. Someone still has to decide what to build, check what it missed, and answer for what ships.
                 </p>
                 <div class="flex gap-6 items-center flex-wrap">
-                    <span class="text-xs font-mono text-gray-600">Alex Ionica · Founder, TheDev.ai</span>
-                    <a href="https://www.linkedin.com/in/ionicaalexandru/" target="_blank" rel="noopener" class="text-xs font-mono text-brand-accent hover:underline">LinkedIn →</a>
+                    <span class="text-sm text-gray-600">Alex Ionica, founder of thedev.ai</span>
+                    <a href="https://www.linkedin.com/in/ionicaalexandru/" target="_blank" rel="noopener" class="text-sm text-brand-accent hover:underline">LinkedIn</a>
                 </div>
             </div>
             <div class="absolute -right-20 -bottom-20 text-[200px] font-bold text-white/[0.02] pointer-events-none select-none italic">ALEX</div>
@@ -313,31 +377,27 @@
 <section id="contact" class="py-24 bg-brand-accent text-black">
     <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-start gap-12">
         <div class="max-w-xl">
-            <div class="inline-flex items-center gap-2 bg-black/10 px-4 py-2 mb-8">
-                <div class="w-1.5 h-1.5 rounded-full bg-black/40"></div>
-                <span class="text-xs font-mono tracking-widest text-black/60">Available from January 2027</span>
-            </div>
             <h2 class="text-4xl md:text-6xl font-bold tracking-tighter mb-6 leading-tight">
-                Planning something for the new year?
+                Tell me what you are building.
             </h2>
-            <p class="text-lg font-medium opacity-70 leading-relaxed mb-4">
-                The best engagements start with a conversation weeks before the work does. Tell me what you're building, what's at stake, and when you need to move — I'll tell you whether I can help.
+            <p class="text-lg font-medium opacity-80 leading-relaxed mb-4">
+                Send a short note about your system, what worries you, and when you need it done. I will tell you if I can help and what the first step would be.
             </p>
-            <p class="text-sm opacity-60">No pitch decks. No account managers. A direct conversation with Alex, now, so you're not scrambling in January.</p>
+            <p class="text-sm opacity-70">You talk to me directly, not to an account manager.</p>
         </div>
         <div class="flex flex-col gap-4 items-start">
-            <a href="mailto:alex@thedev.ai" class="px-12 py-6 bg-black text-white font-bold uppercase tracking-widest text-lg hover:scale-105 transition-transform inline-block">
-                Email Alex directly
+            <a href="mailto:alex@thedev.ai" class="px-12 py-6 bg-black text-white font-bold text-lg hover:scale-105 transition-transform inline-block">
+                Email Alex
             </a>
-            <p class="text-xs opacity-50 font-mono">alex@thedev.ai</p>
+            <p class="text-sm opacity-70">alex@thedev.ai</p>
         </div>
     </div>
 </section>
 
 <!-- FOOTER -->
 <footer class="py-12 bg-black border-t border-white/5">
-    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-gray-600 text-[10px] font-mono tracking-widest uppercase">
-        <div>© 2026 TheDev.ai · London, UK</div>
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center text-gray-600 text-xs">
+        <div>© 2026 thedev.ai, London, UK</div>
         <div class="flex gap-8 mt-4 md:mt-0">
             <a href="https://www.linkedin.com/in/ionicaalexandru/" target="_blank" rel="noopener" class="hover:text-white transition-colors">LinkedIn</a>
             <a href="#" class="hover:text-white transition-colors">Privacy</a>
